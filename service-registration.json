@@ -15,8 +15,13 @@
         "status": "published",
         "auth_mode": "staff",
         "oauth_defaults": {
-          "grant_types": ["authorization_code", "refresh_token"],
-          "response_types": ["code"],
+          "grant_types": [
+            "authorization_code",
+            "refresh_token"
+          ],
+          "response_types": [
+            "code"
+          ],
           "token_endpoint_auth_method": "none",
           "scopes": [
             "openid",
@@ -47,6 +52,7 @@
             "serv8:secops:incident:read",
             "serv8:secops:containment:propose",
             "serv8:catalog:item:read",
+            "serv8:catalog:sla:read",
             "serv8:agent:gate:read"
           ],
           "consent_required": false
