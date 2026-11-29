@@ -53,7 +53,21 @@
             "serv8:secops:containment:propose",
             "serv8:catalog:item:read",
             "serv8:catalog:sla:read",
-            "serv8:agent:gate:read"
+            "serv8:agent:gate:read",
+            "serv8:cmdb:ci:write",
+            "serv8:cmdb:edge:write",
+            "serv8:cmdb:discovery:write",
+            "serv8:secops:incident:create",
+            "serv8:secops:incident:confirm",
+            "serv8:ops:availability:read",
+            "serv8:ops:availability:write",
+            "serv8:ops:capacity:read",
+            "serv8:supplier:vendor:read",
+            "serv8:supplier:vendor:write",
+            "serv8:supplier:vendor_ticket:read",
+            "serv8:supplier:vendor_ticket:write",
+            "serv8:csi:improvement:read",
+            "serv8:csi:improvement:write"
           ],
           "consent_required": false
         }
