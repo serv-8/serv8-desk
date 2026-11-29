@@ -1,0 +1,12 @@
+{
+  "name": "Serv8:Desk",
+  "short_name": "Serv8:Desk",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#3D7EA6",
+  "theme_color": "#3D7EA6",
+  "description": "Serv8 - staff workbench - ticket queue, triage, problems, CMDB graph, changes, security incidents",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "icons": []
+}

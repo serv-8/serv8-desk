@@ -1,0 +1,57 @@
+{
+  "vertical": "serv8",
+  "services": [],
+  "apps": [
+    {
+      "slug": "desk",
+      "web_dir": "build/web",
+      "listing": {
+        "app_name": "Serv8:Desk",
+        "app_slug": "serv8-desk",
+        "description": "The staff workbench: the ticket queue and triage, major incidents, problems and the known-error database, the CMDB estate with blast radius, change records, and security incidents with containment proposals.",
+        "backend_url": "",
+        "supports_dcr": true,
+        "visibility": "public",
+        "status": "published",
+        "auth_mode": "staff",
+        "oauth_defaults": {
+          "grant_types": ["authorization_code", "refresh_token"],
+          "response_types": ["code"],
+          "token_endpoint_auth_method": "none",
+          "scopes": [
+            "openid",
+            "profile",
+            "email",
+            "offline_access",
+            "serv8:ticket:incident:read",
+            "serv8:ticket:incident:update",
+            "serv8:ticket:incident:resolve",
+            "serv8:ticket:incident:close",
+            "serv8:ticket:incident:reopen",
+            "serv8:ticket:incident:create",
+            "serv8:ticket:message:create",
+            "serv8:ticket:major:declare",
+            "serv8:ticket:major:status",
+            "serv8:problem:problem:read",
+            "serv8:problem:problem:confirm",
+            "serv8:problem:kedb:read",
+            "serv8:problem:kedb:lookup",
+            "serv8:problem:kedb:publish",
+            "serv8:cmdb:ci:read",
+            "serv8:cmdb:drift:read",
+            "serv8:cmdb:drift:decide",
+            "serv8:cmdb:internal:traverse",
+            "serv8:change:change:read",
+            "serv8:change:change:create",
+            "serv8:change:change:assess",
+            "serv8:secops:incident:read",
+            "serv8:secops:containment:propose",
+            "serv8:catalog:item:read",
+            "serv8:agent:gate:read"
+          ],
+          "consent_required": false
+        }
+      }
+    }
+  ]
+}
