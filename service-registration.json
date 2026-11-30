@@ -70,7 +70,8 @@
             "serv8:csi:improvement:write"
           ],
           "consent_required": false
-        }
+        },
+        "allow_signup": false
       }
     }
   ]
