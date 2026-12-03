@@ -1,5 +1,7 @@
 # Serv8:Desk - Staff Workbench App
 
+**Website: [serv.sentin8.dev](https://serv.sentin8.dev/)** - the product pages, the design of record per service, and the security model.
+
 ## Summary
 
 Serv8:Desk is the staff workbench for the serv8 vertical: the Flutter web app a
